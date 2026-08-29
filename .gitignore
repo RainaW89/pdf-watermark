@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.exe
+.venv/
+venv/
+log/
+*.log
+*_水印版.pdf
